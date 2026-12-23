@@ -118,6 +118,14 @@ The application will open in your default web browser.
 - Provide more detailed debugging assistance.
 - Add learning levels for beginners and advanced users.
 
+## 🚀 Live Demo
+
+Try the Python Programming Assistant here:
+
+🔗 **[Launch Python Programming Assistant](https://pythonassistant-d33famvrpahvf4wqbjsubq.streamlit.app/)**
+
+Explore Python concepts, get code examples, and understand programming errors with your AI-powered assistant!
+
 ## ⚠️ Disclaimer
 
 This assistant is designed for educational purposes and focuses on Python programming-related queries. Always test generated code before using it in real-world applications.
